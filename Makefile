@@ -7,7 +7,7 @@ export EURO_OFFICE_DS_VERSION := v9.3.8
 export ONLYOFFICE_DS_VERSION := 10.0
 export COLLABORA_CODE_VERSION := 26.04.6.1.1
 export AIO_TALK_VERSION := latest
-export ZAP_PROXY_VERSION := 2.17.0
+export ZAP_PROXY_VERSION := 2.17.1
 
 COMPOSE := docker compose -f docker-compose-common.yaml
 
